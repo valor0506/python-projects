@@ -1,0 +1,7 @@
+customtkinter
+bcrypt
+geopy
+flask
+opencv-python
+pillow
+wmi

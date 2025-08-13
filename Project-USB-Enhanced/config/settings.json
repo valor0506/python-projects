@@ -1,0 +1,7 @@
+{
+  "allowed_location": [12.9716, 77.5946],
+  "location_radius_km": 1,
+  "allowed_hours": [9, 18],
+  "inactivity_timeout_min": 5,
+  "max_login_attempts": 3
+}
